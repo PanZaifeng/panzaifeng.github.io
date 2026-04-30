@@ -39,7 +39,7 @@ Also, shout-out to my roommate, who is an expert in computer architecture—chec
 
 - University of California, San Diego (UCSD), 2024 - Present \\
   Ph.D. student in Computer Science & Engineering \\
-  Advisor: Prof. [Yufei Ding](https://picassolab.squarespace.com/yufei)
+  Advisor: Prof. [Yufei Ding](https://sites.google.com/ucsd.edu/yufeiding/people/prof-yufei-ding?authuser=0)
 
 - Renmin University of China (RUC), 2021 - 2024 \\
   M.S. in Computer Software and Theory \\
